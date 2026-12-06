@@ -1,0 +1,32 @@
+@font-face {
+
+    font-family: "Monotype Corsiva";
+
+    src: url("MTCORSVA.TTF");
+
+}
+
+h1,
+h2,
+h3 {
+    color: purple;
+    font-family: "Monotype Corsiva";
+}
+
+.red {
+    color: red;
+    font-family: 'Times New Roman';
+    font-size: 18pt;
+}
+
+.yellow {
+    color: yellow;
+    font-family: 'Times New Roman';
+    font-size: 20pt;
+}
+
+.green {
+    color: green;
+    font-family: 'Times New Roman';
+    font-size: 22pt;
+}

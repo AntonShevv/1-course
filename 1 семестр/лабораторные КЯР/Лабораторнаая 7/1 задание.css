@@ -1,0 +1,35 @@
+div {
+    float: left;
+    margin: 40px;
+}
+
+.divOne :hover {
+    transform: scale(0.5);
+}
+
+.divTwo:hover {
+    transform: rotate(45deg);
+}
+
+.divThree:hover {
+    transform: translate(50px);
+}
+
+.divFour:hover {
+    transform: skew(-20deg);
+}
+h1 {
+    text-align: center;
+    animation: h1 4s linear infinite;
+}
+@keyframes h1 {
+    0% {
+    opacity: 0;
+    }
+    50% {
+    opacity: 0.8;
+    }
+    100% {
+    opacity: 0;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Вдоль произвольной кривой</title>
+    <style>
+        body {
+            display: flex;
+            height: 100vh;
+
+        }
+
+        svg {
+            margin: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="200px" width="200px">
+        <circle cx="100px" cy="100px" r="100px" fill="blue" stroke-width="3" stroke="black">
+            <animate attributeName="stroke" values="red" dur="0.3s" begin="mouseover" fill="freeze" />
+            <animate attributeName="stroke" values="black" dur="0.3s" begin="mouseout" fill="freeze" />
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="200px" width="250px">
+        <rect x="30px" y="10px" width="180px" height="180px" fill="red" stroke-width="3" stroke="black">
+            <animate attributeName="stroke-dasharray" from="0" to="720" dur="15s" begin="0s" repeatCount="indefinite" />
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="300px" width="260px">
+        <ellipse cx="125px" cy="125px" rx="125px" ry="75px" fill="green" stroke="black">
+            <animate attributeName="fill" values="blue" dur="3s" begin="click" fill="freeze" />
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="700px" width="180px">
+        <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:rgb(0,255,0);stop-opacity:1" />
+                <stop offset="100%" style="stop-color:rgb(255,165,0);stop-opacity:1" />
+            </linearGradient>
+        </defs>
+        <polygon points="0,0 5,180 180,180" fill="url(#grad)" />
+        <animate attributeName="fill" values="yellow;url(#grad)" dur="3s" repeatCount="indefinite" />
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="700px" width="180px">
+    <path
+    style="fill:none;stroke:#ff00f2;stroke-width:1;stroke-opacity:1"
+    d="m 30.190596,143.40533 h 84.533674 l -29.813217,24.15248 h 86.420587 l -1.50953,-0.37738"
+    id="path1" />
+    </svg>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+@font-face {
+
+    font-family: "Monotype Corsiva";
+    src: url("MTCORSVA.TTF");
+
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    text-align: center;
+}
+
+@import url(https://fonts.googleapis.com/css?family=Rubik+One&subset=latin,cyrillic);
+
+.word {
+    color: blue;
+    font-family: Arial;
+    font-size: 16pt;
+}
+
+.first {
+    text-indent: 100px;
+    margin: 0px;
+}
+
+.second {
+    text-indent: 100px;
+    margin: 0px;
+}
+
+.third {
+    text-indent: 100px;
+    margin: 0px;
+}
+
+.four {
+    text-indent: 100px;
+    margin: 0px;
+}
+
+div {
+    margin: 0 10%;
+}
+
+.letter {
+    color: red;
+    font-size: 150%;
+    font-family: serif;
+    position: relative;
+}
+
+.gradient-text {
+    font-family: 'Rubik One', sans-serif;
+    font-size: 50px;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #0B2349 33%, #0D61BC 66%, #8AA9D6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #0B2349;
+    display: table;
+    margin: 20px auto;
+}
+
+
+tbody td {
+    color: yellowgreen
+}
+
+h1,
+h2,
+h3 {
+    color: purple;
+    font-family: "Monotype Corsiva";
+}
+
+.li {
+    list-style: none;
+    background-image: url(маркер.png);
+    background-repeat: no-repeat;
+    background-position: 0 4px;
+    padding-left: 25px;
+    margin-bottom: 10px;
+}
+
+.logotip {
+    position: absolute;
+    top: 0;
+    right: 0;
+    float: right;
+    position: fixed;
+}
+
+.foto1 {
+    float: left;
+    padding-left: 20px
+}
+
+.foto2 {
+    float: right;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    clear: none;
+}
+
+.divclass {
+    display: inline-block;
+    border: 20px solid yellow;
+}

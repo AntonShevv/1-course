@@ -1,0 +1,23 @@
+td {
+    padding: 30px;
+    border: 1px solid black;
+    font-size: 30px;
+}
+
+table tr:first-child td:nth-child(-n + 10),
+td:first-child,
+td:last-child,
+tr:last-child td:nth-child(-n + 10) {
+    background-color: rgba(128, 128, 128, 0.666);
+    empty-cells: hide;
+    padding: 20px;
+    text-align: center;
+}
+
+table tr:nth-child(even):nth-child(-n + 9) td:nth-child(2n+3):nth-child(-n + 9) {
+    background-color: black;
+}
+
+table tr:nth-child(odd):nth-last-child(-n + 9) td:nth-child(2n+2):nth-child(-n + 9) {
+    background-color: black;
+}

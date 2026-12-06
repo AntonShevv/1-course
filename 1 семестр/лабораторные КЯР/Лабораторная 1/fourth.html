@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .mainLabel {
+            display: inline-block;
+            width: 180px;
+            text-align: right;
+            margin: 10px;
+        }
+    </style>
+    <meta charset="UTF-8" />
+    <title>
+        Форма
+    </title>
+</head>
+
+<body>
+    <p style="font-size:200%"><strong> Данные студента</strong></p>
+    <form> 
+        <label class="mainLabel" for="lastname">Имя студента</label>
+        <input type="text" name="lastname" required placeholder="обязательно заполнить" />
+        <br>
+        <label class="mainLabel" for="surname">Отчество студента</label>
+        <input type="text" name="surname" required placeholder="обязательно заполнить" />
+        <br>
+        <label class="mainLabel" for="lastname">Фамилия студента</label>
+        <input type="text" name="lastname" required placeholder="обязательно заполнить" />
+        <br>
+        <label class="mainLabel" for="email">Адрес почты</label>
+        <input type="email" name="email" />
+        <br>
+        <label class="mainLabel" for='phone'>Контактный номер</label>
+        <input type='tel' name='phone' pattern="+375 (29|33|25|44) [0-9]{3}-[0-9]{2}-[0-9]{2}"/>
+        <br>
+        <label class="mainLabel" for='socialMedias'>Какую социальную сеть вы используете?:</label>
+        <input type="checkbox" id="vk" name="vk" />
+        <label for="vk">VK</label>
+        <input type="checkbox" id="facebook" name="facebook" />
+        <label for="facebook">Facebook</label>
+        <input type="checkbox" id="Instagram" name="Instagram" />
+        <label for="Instagram">Instagram</label>
+        <br>
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+
+</html>

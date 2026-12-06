@@ -1,0 +1,196 @@
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  background-color: #f2f2f2;
+}
+ul li {
+  margin: 12px 50px 0px 50px;
+  float: right;
+}
+ul a {
+  display: block;
+  border: 1px solid black;
+  color: #000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.divNav {
+  border: 1px solid black;
+  margin: 15px;
+  padding: 10px;
+  height: 75px;
+}
+
+.formContainer {
+  height: -webkit-fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+.formContainer {
+  width: 500px;
+}
+
+.mainLabel {
+  display: inline-block;
+  width: 180px;
+  text-align: right;
+  margin: 10px;
+}
+
+button {
+  margin: 0px 5px 0px 280px;
+}
+
+.formContainer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: absolute;
+  right: -105px;
+  bottom: 50%;
+  margin: 10px;
+}
+.formContainer .itemForm {
+  padding: 5px;
+  border: 1px solid black;
+}
+
+h1 {
+  font-size: 2em;
+  text-align: center;
+}
+
+p {
+  font-size: 1em;
+  text-align: center;
+}
+
+p {
+  color: red;
+}
+
+.figure .pas figure {
+  margin: 0px 60px;
+  float: left;
+}
+.figure .pas figure img {
+  width: 100px;
+  height: 100px;
+}
+
+.container {
+  display: grid;
+  grid-auto-rows: auto;
+  text-align: center;
+  grid-template-columns: 320px 320px 335px;
+  grid-gap: 25px;
+}
+.container .item {
+  border: 1px solid black;
+  text-align: center;
+}
+
+.divOne {
+  border: 1px solid black;
+  margin: 10px;
+  padding: 10px;
+}
+
+footer {
+  font-size: 20px;
+}
+
+.divTwo {
+  float: right;
+}
+.divTwo figure {
+  float: left;
+}
+
+.containerTwo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin: 20px;
+}
+.containerTwo .itemTwo {
+  border: 1px solid black;
+  width: 71%;
+}
+
+.containerThree {
+  display: grid;
+  grid-auto-rows: auto;
+  text-align: center;
+  grid-template-columns: 550px;
+  grid-gap: 10px;
+}
+.containerThree .itemThree {
+  display: grid;
+  padding: 5px;
+  border: 1px solid black;
+}
+.containerThree .itemThree figure img {
+  width: 100px;
+  height: 100px;
+}
+
+.containerH1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  width: 94.5%;
+  position: absolute;
+  margin: 0px 0px 20px 0px;
+  justify-content: flex-end;
+  top: 50%;
+  left: 4%;
+}
+.containerH1 .itemH1 {
+  width: 27.2%;
+  border: 1px solid black;
+}
+
+.logo figure {
+  position: absolute;
+  top: 10px;
+  left: 40px;
+}
+.logo figure img {
+  width: 70px;
+  height: 70px;
+}
+
+.containerFoto {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  position: absolute;
+  left: 72.5%;
+  top: 63%;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.containerFoto .itemFoto {
+  width: 380px;
+  border: 1px solid black;
+}
+.containerFoto .itemFoto figure {
+  float: left;
+}
+.containerFoto .itemFoto figure img {
+  height: 75px;
+  width: 75px;
+}

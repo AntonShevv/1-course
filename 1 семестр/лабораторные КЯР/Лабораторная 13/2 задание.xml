@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="products.xslt"?>
+<students>
+    <student>
+        <name>Иванов Иван</name>
+        <subject>Математика</subject>
+        <grade>4</grade>
+        <teacher>Петрова Наталья Ивановна</teacher>
+    </student>
+    <student>
+        <name>Петрова Елена</name>
+        <subject>Физика</subject>
+        <grade>9</grade>
+        <teacher>Сидоров Алексей Петрович</teacher>
+    </student>
+    <student>
+        <name>Сидоров Андрей</name>
+        <subject>История</subject>s
+        <grade>3</grade>
+        <teacher>Смирнова Ольга Михайловна</teacher>
+    </student>
+</students>

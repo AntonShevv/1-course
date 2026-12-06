@@ -1,0 +1,63 @@
+@font-face {
+
+    font-family: "Caveat";
+    src: url("fonts/Caveat.TTF");
+}
+
+h1 {
+    font-family: "Caveat";
+    text-align: center;
+    font-style: bold;
+    font-size: 45px;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+
+@font-face {
+    font-family: "Exo 2";
+    src: url(fonts/Exo2.ttf)
+}
+
+h2 {
+    font-family: "Exo 2";
+    margin-top: 0.2rem;
+    margin-bottom: 1.2em;
+    text-indent: 25px;
+    text-align: left;
+}
+
+@font-face {
+    font-family: "Comfortaa";
+    src: url(fonts/Comfortaa.ttf);
+}
+
+.Comfortaa {
+    font-family: "Comfortaa";
+    font-size: 20px;
+    line-height: 200%;
+    text-align: justify;
+    text-indent: 25px;
+    margin: 0;
+}
+
+p::first-letter {
+    font-style: bold;
+    font-size: 45px;
+    color: white;
+    background-color: hsla(275, 100%, 10%, 1);
+}
+
+li::first-line {
+    text-transform: capitalize;
+    font-family: "Comfortaa";
+    color: black;
+    font-size: 20px;
+}
+
+.h02 {
+    margin: 0;
+}
+
+li {
+    color: blue;
+}

@@ -1,0 +1,128 @@
+div {
+    perspective: 1500px;
+    float: left;
+    margin:5px
+}
+
+.animation1 {
+    animation: animationone 5s linear;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+.animation2 {
+    animation: animationtwo 5s linear;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+.animation3 {
+    animation: animationthree 5s linear;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+.animation4 {
+    animation: animationfour 5s linear;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+@keyframes animationone {
+    0% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(45deg);
+    }
+
+    50% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(0deg);
+    }
+
+    100% {}
+
+}
+
+@keyframes animationtwo {
+    0% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(45deg);
+        filter: blur(0px)
+    }
+
+    50% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(0deg);
+        filter: blur(0px)
+    }
+
+    100% {
+        filter: blur(10px)
+    }
+
+}
+
+@keyframes animationthree {
+    0% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(45deg);
+        filter: grayscale(0);
+    }
+
+    50% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(0deg);
+        filter: grayscale(0);
+    }
+
+    100% {
+        filter: grayscale(1);
+    }
+
+}
+
+@keyframes animationfour {
+    0% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(45deg);
+        filter: invert(0);
+    }
+
+    50% {
+        margin: 0;
+        width: 60px;
+        transform: rotateY(0deg);
+        filter: invert(0);
+    }
+
+    100% {
+        filter: invert(1);
+    }
+
+}
+
+h1 {
+    text-align: center;
+    animation: h1 4s linear infinite;
+}
+
+@keyframes h1 {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}

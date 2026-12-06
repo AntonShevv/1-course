@@ -1,0 +1,30 @@
+ul {
+    list-style-type: none;
+}
+ul a {
+    display: block;
+    width: 150px;
+    height: 25px;
+    padding: 5px 15px 5px 15px;
+
+}
+aside {
+    float: right
+}
+
+.one a:link {
+    color: red;
+    text-decoration: none;
+}
+
+.two a:visited {
+    color: #8B0000;
+}
+
+.three a:hover {
+    color: green;
+}
+
+.four a:active {
+    color: rgb(184, 134, 11)
+}

@@ -1,0 +1,81 @@
+#burger,[for =burger]
+{
+  display: none;
+}
+
+[for = "burger"]::before{
+  content: "\2261";
+}
+
+@media screen and (max-width:500px) {
+  .flex-container {
+    width: 80%;
+    flex-wrap:wrap;
+  }
+  
+  [for="burger"] {
+    display: block;
+    position: absolute;
+    width: 40px;
+    text-align: center;
+    right: 20px;
+    bottom:93vh;
+  }
+
+  header{
+    display: none;
+  }
+
+  #burger:checked+[for ="burger"]::before{
+    content: "\2716";
+  }
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  text-align: center;
+  width: auto;
+}
+
+.item {
+  border: 1px solid black;
+  padding: 20px;
+  margin: 10px;
+  flex-grow: 1;
+  height: fit-content;
+  width: fit-content;
+}
+
+.item2 {
+  border: 1px solid black;
+  padding: 20px;
+  margin: 10px;
+  flex-grow: 2;
+  height: fit-content;
+  width: fit-content;
+}
+
+
+ul li {
+  display: inline;
+  float: right
+}
+
+ul a {
+  margin:2px;
+  padding: 10px;
+  display: inline-block;
+  text-decoration: none;
+  color: blue;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+
+

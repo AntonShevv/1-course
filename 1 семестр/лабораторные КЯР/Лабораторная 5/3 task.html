@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style3.css" <meta charset="UTF-8" />
+    <title>
+        3 задание
+    </title>
+</head>
+
+<body>
+    
+    <div>
+       
+        <form>
+            <p style="font-size:200%">Регистрация постоянного клиента</p>
+
+            <p>
+                <label for="lastname">Фамилия:</label>
+                <input type="text" name="lastname" required placeholder />
+            </p>
+            <p>
+                <label for="myname">Имя:</label>
+                <input type="text" name="myname" id="myname" required placeholder />
+            </p>
+            <p>
+                <label for="surname">Отчество:</label>
+                <input type="text" name="lastname" id="surname" required placeholder />
+            </p>
+            <p>
+                <label for="age">Ваш возвраст:</label>
+                <input type="number" name="age" required placeholder />
+            </p>
+            <p>
+                <label>Пол:</label>
+                <label for="male" class="labelCheckBox">мужской</label>
+                <input type="checkbox" id="male" name="male" />
+                <label for="female" class="labelCheckBox">женский</label>
+                <input type="checkbox" id="female" name="female" />
+              
+            </p>
+            <p>
+                <label for='email'>Email:</label>
+                <input type="email" name="email" required placeholder />
+            </p>
+            <p>
+                <label for="country">Страна проживания:</label>
+                <input type="text" name="country" required placeholder />
+            </p>
+            <p>
+                <label for="refer">Откуда вы узнали о нас?</label>
+                <select type="refer" name="refer" required placeholder>
+                    <option value="null">Выберите вариант</option>
+                    <option value="1">От друзей</option>
+                    <option value="2">Сам</option>
+                    <option value="3">Интернет</option>
+                </select>
+            </p>
+            <p>
+                <label for="date">Дата заполнения</label>
+                <input type="date" name="date" required placeholder />
+            </p>
+            <p>
+                <input type="submit" value="Регистрация" />
+                <input type="reset" value="Отмена" />
+            </p>
+        </form>
+    </div>
+</body>
+
+</html>

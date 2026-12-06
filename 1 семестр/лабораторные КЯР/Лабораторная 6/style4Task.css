@@ -1,0 +1,58 @@
+div {
+    float: left;
+}
+
+.firstBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background: linear-gradient(blue, purple, red);
+}
+
+.secondBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background: repeating-linear-gradient(45deg,
+            blue 0px,
+            blue 5px,
+            red 5px,
+            red 10px);
+}
+
+.thirdBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background: radial-gradient(hsl(60, 100%, 50%), hsl(120, 100%, 25%));
+}
+
+.fourthBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background: repeating-radial-gradient(hsl(60, 100%, 50%) 5px,
+            hsl(60, 100%, 50%) 10px,
+            hsl(120, 100%, 25%) 1px,
+            hsl(120, 100%, 25%) 16px);
+}
+
+.fifthBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background: radial-gradient(hsl(60, 100%, 50%),hsl(120, 100%, 25%),hsl(240,100%,50%));
+}
+
+.sixthBorder {
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 5px;
+    padding: 50px;
+    background-image: linear-gradient(to right, yellow, green 50%, transparent 85%),linear-gradient(black, white 45%, white 60%, blue 70%, blue 80%, rgb(212, 0, 255) 90%);
+}

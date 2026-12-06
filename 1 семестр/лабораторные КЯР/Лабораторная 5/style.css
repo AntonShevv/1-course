@@ -1,0 +1,24 @@
+table {
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: center;
+  font-size: 32px;
+  font-style: italic;
+}
+
+table tr:first-child {
+  background-color: aqua;
+}
+
+td {
+  border: 1px solid red;
+  margin: 5px;
+  padding: 10px;
+
+}
+
+th {
+  border: 1px solid red;
+}

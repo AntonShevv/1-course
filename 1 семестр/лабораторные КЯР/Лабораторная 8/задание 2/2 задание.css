@@ -1,0 +1,37 @@
+div {
+    margin: 25px;
+    display: inline-block;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+.divOne:hover {
+    background: black;
+    color: white;
+}
+.divTwo:hover {
+    /* outline-color: yellow;
+    border: 10px red solid; */
+    border: 4px solid red;
+    outline: 4px solid yellow;
+}
+
+.divThree:hover {
+    border-width: 7px 0px;
+    border-style: solid;
+    border-color: green white;
+}
+
+.divFour:hover {
+    border-width: 0px 7px;
+    border-style: solid;
+    border-color: white blue;
+}
+
+.divFive:hover {
+    border: 1px solid white;
+    background: radial-gradient(hsl(60, 100%, 50%), hsl(300, 100%, 50%), hsl(180, 100%, 50%));
+}
+h1 {
+    text-align: center;
+}

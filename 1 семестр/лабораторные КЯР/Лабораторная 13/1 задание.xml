@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="product.xslt"?>
+<products>
+    <product>
+        <name>Смартфон XYZ</name>
+        <price>499.99</price>
+        <description>Мощный смартфон с расширенными функциями.</description>
+    </product>
+    <product>
+        <name>Джинсы</name>
+        <price>899.99</price>
+        <description>Классические синие мужские джинсы.</description>
+    </product>
+    <product>
+        <name>Кроссовки</name>
+        <price>129.99</price>
+        <description>Спортивные кроссовки для активного образа жизни.</description>
+    </product>
+    <product>
+        <name>Наушники</name>
+        <price>199.99</price>
+        <description>Беспроводные наушники для любителей музыки.</description>
+    </product>
+    <product>
+        <name>Рюкзак</name>
+        <price>100.99</price>
+        <description>Прочный и вместительный рюкзак для ежедневного использования.</description>
+    </product>
+</products>

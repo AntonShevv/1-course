@@ -1,0 +1,107 @@
+div {
+    float: left;
+}
+
+@keyframes around {
+    0% {
+        left: 0px;
+    }
+
+    100% {
+        left: 200px;
+    }
+
+}
+
+.divOne {
+    position: relative;
+    animation: around 4s linear infinite;
+}
+
+@keyframes around2 {
+    0% {
+        border-radius: 0%;
+        right:-150px;
+        top: 0px;
+    }
+
+    100% {
+        overflow: hidden;
+        border-radius: 50%;
+        right:-150px;
+        top: 300px;
+    }
+}
+.divTwo {
+    position: relative;
+    animation: around2 4s linear infinite;
+}
+
+@keyframes around3 {
+    0% {
+        right:1200px;
+        bottom:-600px;
+    }
+    100% {
+        right:-1700px;
+        bottom:-600px
+    }
+}
+
+.divThree {
+    position: relative;
+    animation: around3 2s linear infinite;
+}
+
+
+@keyframes around4 {
+    0% {
+        top: 0px;
+    }
+
+    100% {
+        top: 50px;
+    }
+
+}
+
+.divFour {
+    position: relative;
+    animation: around4 4s linear infinite;
+}
+
+@keyframes around5 {
+    0% {
+        left: 0;
+        top: 0;
+    }
+
+    25% {
+        left: 200px;
+        top: 0;
+    }
+
+    50% {
+        left: 200px;
+        top: 200px;
+    }
+
+    75% {
+        left: 0;
+        top: 200px;
+    }
+
+    100% {
+        left: 0;
+        top: 0;
+    }
+}
+
+.divFive {
+    position: relative;
+    animation: around5 4s linear infinite;
+}
+
+h1 {
+    text-align: center;
+}

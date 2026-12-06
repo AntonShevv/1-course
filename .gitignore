@@ -1,0 +1,83 @@
+# ===== C++ build artifacts =====
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+*.a
+*.lib
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.mod
+*.cmake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build/
+bin/
+lib/
+Debug/
+Release/
+x64/
+x86/
+*.tlog
+*.lastbuildstate
+*.log
+*.recipe
+*.ipch
+*.iobj
+*.ipdb
+
+# ===== IDE / Editor =====
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.swp
+*.swo
+*.tmp
+
+# ===== Node.js / JS tooling =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+coverage/
+
+# ===== Frontend temporary files =====
+*.cache
+.cache/
+*.DS_Store
+
+# ===== Browser tools =====
+.sass-cache/
+*.map
+
+# ===== OS-specific =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== Agent / tooling =====
+.freebuff/
+
+# ===== Nested repo history backup =====
+**/.git_backup/

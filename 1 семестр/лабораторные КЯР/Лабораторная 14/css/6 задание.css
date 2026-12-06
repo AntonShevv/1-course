@@ -1,0 +1,40 @@
+@import url(https://fonts.googleapis.com/css?family=Rubik+One&subset=latin,cyrillic);
+@font-face {
+  font-family: "Monotype Corsiva";
+  src: url("MTCORSVA.TTF");
+}
+h1,
+h2,
+h3 {
+  color: purple;
+  font-family: "Monotype Corsiva";
+}
+
+.word {
+  color: blue;
+  font-family: Arial;
+  font-size: 16pt;
+}
+
+.letter {
+  color: red;
+  font-size: 150%;
+  font-family: serif;
+  position: relative;
+  top: 5px;
+}
+
+.gradient-text {
+  font-size: 50px;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  text-align: center;
+}
+
+tbody td {
+  color: yellowgreen;
+}

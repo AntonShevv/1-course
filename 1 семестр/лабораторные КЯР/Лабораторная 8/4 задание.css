@@ -1,0 +1,62 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+    position: relative;
+}
+li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 0;
+}
+li:hover ul {
+    display: block;
+}
+li ul li {
+    display: block;
+}
+li ul li a {
+    display: block;
+    width: 85%;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+}
+ul li {
+    display: inline;
+    float: left;
+    zoom: 120%;
+}
+ul a {
+    display: inline-block;
+    border: 1px solid black;
+    padding: 5px 40px 5px 40px;
+    text-decoration: none;
+    color: black;
+    margin: 2px;
+    text-align: center;
+}
+.nav .ul li a {
+    background: url(facultet.png) no-repeat 0 0;
+}
+
+.nav .pim a:hover {
+    background-position: 0 -90px;
+}
+
+.nav .xtit a:hover {
+    background-position: 0 -60px;
+}
+
+.nav .it .a:hover {
+    background-position: 0 -30px;
+}
+
+.nav ul .it .a {
+    background: url(facultet.png) no-repeat 0 0;
+}

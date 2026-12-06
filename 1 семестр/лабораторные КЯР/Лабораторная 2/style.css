@@ -1,0 +1,14 @@
+@font-face {
+
+    font-family: "Monotype Corsiva";
+
+    src: url("MTCORSVA.TTF");
+
+}
+
+h1,
+h2,
+h3 {
+    color: purple;
+    font-family: "Monotype Corsiva";
+}

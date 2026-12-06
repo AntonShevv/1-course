@@ -1,0 +1,62 @@
+div {
+    float: left;
+    width: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.redBorder {
+    border: 6px outset rgb(255, 0, 0);
+}
+
+.greenBorder {
+    border: 6px dashed rgb(0, 255, 0);
+}
+
+.blueBorder {
+    border: 6px dotted rgb(0, 0, 255);
+}
+
+.cyanBorder {
+    border: 6px double rgb(0, 255, 255);
+}
+
+.purpleBorder {
+    border: 6px groove rgb(245, 0, 245);
+}
+
+.yellowBorder {
+    border: 6px inset rgb(255, 255, 0);
+}
+
+.blackBorder {
+    border: 6px solid rgb(1, 1, 1);
+}
+
+span {
+    display: inline-block;
+    background-color: #FFA500;
+    margin: 5px;
+    padding: 5px;
+    border: 5px solid #FF4500
+}
+
+.paragraph1 {
+    text-align: center;
+    display: inline-block;
+    width: 400px;
+    border: 5px solid #FF7F50;
+}
+
+.paragraph2 {
+    display: inline-block;
+    border: 5px solid red;
+    border-radius: 20px/40px;
+    box-shadow: inset 2px 2px 8px 8px rgba(0, 0, 0, .5);
+    overflow: auto;
+}
+
+.paragraph3 {
+    display: inline-block;
+    border: 5px solid #FF6347;
+}

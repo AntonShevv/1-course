@@ -1,0 +1,41 @@
+@mixin form() {
+    display: inline-block;
+    width: 180px;
+    text-align: right;
+    margin: 10px;
+}
+
+%height {
+    height: fit-content;
+}
+
+%width {
+    width: 500px;
+}
+
+@mixin flexible() {
+    display: flex;
+}
+
+.mainLabel {
+    @include form();
+}
+
+button {
+    margin: 0px 5px 0px 280px;
+}
+
+.formContainer {
+    @include flexible();
+    @extend %height;
+    @extend %width;
+    position: absolute;
+    right: -105px;
+    bottom: 50%;
+    margin: 10px;
+
+    .itemForm {
+        padding: 5px;
+        border: $border;
+    }
+}

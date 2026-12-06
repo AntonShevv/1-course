@@ -1,0 +1,18 @@
+h1 {
+    text-align: center;
+    animation: h1 4s linear infinite;
+}
+
+@keyframes h1 {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}

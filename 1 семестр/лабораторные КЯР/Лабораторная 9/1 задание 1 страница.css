@@ -1,0 +1,24 @@
+.container{
+    grid-template-columns:1fr 4fr 2fr;
+    grid-template-rows: 97vh;
+    grid-gap:25px;
+    display: grid;
+    text-align: center;
+    overflow: hidden;
+
+}
+.item1{
+    border:1px solid black;
+    padding:100px;
+    writing-mode:vertical-lr ;
+    text-orientation: upright;
+    text-align: center;
+    vertical-align:baseline;
+    justify-self: center;
+}
+ .container .item{
+    border:1px solid black;
+    padding:10px;
+    text-align: center;
+}
+

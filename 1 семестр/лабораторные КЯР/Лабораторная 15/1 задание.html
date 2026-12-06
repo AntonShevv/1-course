@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Фотогалерея</title>
+    <style>
+        .gallery {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .gallery img {
+            width: 200px;
+            height: 150px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+        .description {
+            display: none;
+            position: relative;
+            padding: 10px;
+            box-sizing: border-box;
+   
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="gallery">
+        <div onmouseover="toggleContent(this)" onmouseout="toggleContent(this)">
+            <img src="фотогалерея/созвездие близнецов.jpg" alt="Photo 1">
+            <div class="description">
+                <p>Созвездие близнецов</p>
+                <p>Созвездие близнецов</p>
+            </div>
+        </div>
+        <div>
+            <img src="фотогалерея/созвездие весов.jpg" alt="Photo 2" onclick="this.style.border='10px solid red'">
+        </div>
+        <div>
+            <img src="фотогалерея/созвездие водолея.png" alt="Photo 3"
+                onmouseover="this.src='фотогалерея/созвездие льва.jpg'"
+                onmouseout="this.src='фотогалерея/созвездие водолея.png'">
+        </div>
+    </div>
+    <script>
+      function toggleContent(element) {
+            let img = element.querySelector('img');
+            let desc = element.querySelector('.description');
+
+            if (img.style.display !== 'none') {
+                img.style.display = 'none';
+                desc.style.display = 'block';
+            } else {
+                img.style.display = 'block';
+                desc.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+
+</html>
